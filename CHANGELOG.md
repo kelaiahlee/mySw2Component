@@ -46,3 +46,7 @@ the following form: YYYY.0M.0D.
 ## Removed
 
 - referenced {@code naturalnumber} and replaced it with my component
+
+### jsut a reminder
+- stil have to finish steamLibrary1L, and make a file to showcase
+bc i skipped that step in 02 proof of concept
