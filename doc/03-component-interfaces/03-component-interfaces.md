@@ -1,8 +1,8 @@
 # Portfolio Part 3: Component Interfaces
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) and delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) and delete this comment -->
-- **Due Date**: <!-- TODO: fill out with due date and time (e.g., 10/17 @ 3:10 PM EST) and delete this comment -->
+- **Name**: Kelaiah Evans
+- **Dot Number**: evans.3211
+- **Due Date**: 12/9 @ 11:59 PM EST
 
 ## Assignment Overview
 
@@ -41,58 +41,6 @@ considering the types of functionality that your user would want. If it helps,
 ask yourself the following: what would I (as in you, the reader) want this
 component to be able to do? Now that you've had a chance to create a
 proof-of-concept, you should be able to answer this question to some extent.
-
-## Assignment Checklist
-
-<!-- TODO: browse the checklist then delete this comment -->
-
-To be sure you have completed everything on this assignment, we have littered
-this document with TODO comments. You can browse all of them in VSCode by
-opening the TODOs window from the sidebar. The icon looks like a tree and will
-likely have a large number next to it indicating the number of TODOS. You'll
-chip away at that number over the course of the semester. However, if you'd
-like to remove this number, you can disable it by removing the following
-line from the `settings.json` file:
-
-```json
-"todo-tree.general.showActivityBarBadge": true,
-```
-
-Which is not to be confused with the following setting that adds the counts
-to the tree diagram (you may remove this one as well):
-
-```json
-"todo-tree.tree.showCountsInTree": true,
-```
-
-## Assignment Learning Objectives
-
-Without learning objectives, there really is no clear reason why a particular
-assessment or activity exists. Therefore, to be completely transparent, here is
-what we're hoping you will learn through this particular aspect of the portfolio
-project. Specifically, students should be able to:
-
-1. Identify areas of improvement in previous designs and strategies to address
-   them
-2. Provide contracts for clients via method headers
-3. Assemble a kernel interface in line with the software sequence discipline
-4. Assemble an enhanced interface in line with the software sequence discipline
-
-## Assignment Rubric
-
-Again, to be completely transparent, most of the portfolio project, except the
-final submission, is designed as a formative assessment. Formative assessments
-are meant to provide ongoing feedback in the learning process. Therefore,
-the rubric is designed to assess the learning objectives *directly* in a way
-that is low stakes—meaning you shouldn't have to worry about the grade. Just
-do good work.
-
-| Learning Objective                                                                 | Subcategory              | Weight | Missing                                                         | Beginning                                                                                                              | Developing                                                                         | Meeting                                                                                                                                                           |
-| ---------------------------------------------------------------------------------- | ------------------------ | ------ | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Students should be able to list changes to their design                            | Factual Memory           | 2      | (0) No attempt made to list design changes                      | (.5) Changes were listed but not in the CHANGELOG                                                                      | (1.5) Changes are listed but in chronological order                                | (2) Changes are correctly listed in CHANGELOG in reverse chronological order                                                                                      |
-| Students should be able to provide a hierarchy diagram of their component          | Conceptual Understanding | 2      | (0) No attempt was made to include a hierarchy diagram          | (.5) A hierarchy diagram is included but does not follow the OSU discipline                                            | (1.5) A hierarchy diagram is included with some minor mistakes or missing elements | (2) A proper hierarchy diagram is included which showcases where the two interfaces fit                                                                           |
-| Students should be able to generate client-sided documentation for their component | Factual Creation         | 3      | (0) No attempt is made to generate documentation                | (1) Documentation is included but does not follow expectations from our discipline (e.g., no OSU-specific annotations) | (2) Documentation is included but is no exhaustive                                 | (3) Documentation is included that follows all OSU best practices, such as including standard JavaDoc as well as parameter modes and design by contract as needed |
-| Students should be able to design kernel and enhanced interfaces                   | Procedural Creation      | 3      | (0) No attempt is made to design kernel and enhanced interfaces | (1) Interfaces are created by do not follow OSU discipline                                                             | (2) Interfaces are created with minor bugs like not getting the hierarchy right    | (3) Interfaces are created that properly following the OSU discipline                                                                                             |
 
 Below is further rationale/explanation for the rubric items above:
 
@@ -226,44 +174,3 @@ form ready to complete. Give your pull request a good title like "Completed Part
 If all goes well, you should have a pull request that you can submit to Carmen
 via its URL. The URL should be in the form:
 `https://github.com/username/repo-name/pull/#`
-
-**Note**: you are the owner of the repo, so you are not required to wait for
-feedback before merging. After all, the main purpose of the pull request is to
-put all your changes in once place for a code review. However, I highly
-recommend keeping the pull request open until at least a peer has had a chance
-to look over your changes. Otherwise, you defer needed changes to later pull
-requests, which could sacrifice the overall quality of your work or result in
-major rework.
-
-### Peer Review
-
-Following the completion of this assignment, you will be assigned three
-students' component interfaces assignments for review. Please do not spend a ton
-of time on your reviews, **perhaps 10-15 minutes each**. Your job during the
-peer review process is to help your peers edit their contracts. Specifically,
-you should be helping them with the readability of their contracts. If something
-isn't clear to you, it's probably not clear to others, so help them communicate
-their contracts better. When reviewing your peers' assignments, please treat
-them with respect. We recommend using the following feedback rubric to ensure
-that your feedback is both helpful and respectful (you may want to render the
-markdown as HTML or a PDF to read this rubric as a table).
-
-| Criteria of Constructive Feedback | Missing | Developing | Meeting |
-| --------------------------------- | ------- | ---------- |v ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Specific                          | All feedback is general (not specific)                                                                                            | Some (but not all) feedback is specific and some examples may be provided.                                                                                                                                                                | All feedback is specific, with examples provided where possible                                                                                                       |
-| Actionable                        | None of the feedback provides actionable items or suggestions for improvement                                                     | Some feedback provides suggestions for improvement, while some do not                                                                                                                                                                     | All (or nearly all) feedback is actionable; most criticisms are followed by suggestions for improvement                                                               |
-| Prioritized                       | Feedback provides only major or minor concerns, but not both. Major and minar concerns are not labeled or feedback is unorganized | Feedback provides both major and minor concerns, but it is not clear which is which and/or the feedback is not as well organized as it could be                                                                                           | Feedback clearly labels major and minor concerns. Feedback is organized in a way that allows the reader to easily understand which points to prioritize in a revision |
-| Balanced                          | Feedback describes either strengths or areas of improvement, but not both                                                         | Feedback describes both strengths and areas for improvement, but it is more heavily weighted towards one or the other, and/or descusses both but does not clearly identify which part of the feedback is a strength/area for improvement  | Feedback provides balanced discussion of the document's strengths and areas for improvement. It is clear which piece of feedback is which                             |
-| Tactful                           | Overall tone and language are not appropriate (e.g., not considerate, could be interpreted as personal criticism or attack)       | Overall feedback tone and language are general positive, tactul, and non-threatening, but one or more feedback comments could be interpretted as not tactful and/or feedback leans toward personal criticism, not focused on the document | Feedback tone and language are positive, tactful, and non-threatening. Feedback addesses the document, not the writer                                                 |
-
-### Assignment Feedback
-
-If you'd like to give feedback for this assignment (or any assignment, really),
-make use of [this survey][survey]. Your feedback helps make assignments
-better for future students.
-
-<!-- TODO: follow the link to share your feedback then delete this comment -->
-
-[natural-number-kernel]: https://cse22x1.engineering.osu.edu/common/doc/src-html/components/naturalnumber/NaturalNumberKernel.html
-[natural-number]: https://cse22x1.engineering.osu.edu/common/doc/src-html/components/naturalnumber/NaturalNumber.html
-[survey]: https://forms.gle/dumXHo6A4Enucdkq9
