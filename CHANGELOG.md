@@ -44,6 +44,7 @@ the following form: YYYY.0M.0D.
 - finsihed toString method in kernal
 - finsihed equals method
 - set up base file for proof of concept
+- set up  file for steamLibrary1L
 ## Removed
 
 - referenced {@code naturalnumber} and replaced it with my component
