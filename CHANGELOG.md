@@ -36,4 +36,5 @@ the following form: YYYY.0M.0D.
 ## Added
 -removeAny in the kernal to look at game,time pairs
 - finished intTotalPlayTime method
+-finished PlayedMost
 ## Removed
