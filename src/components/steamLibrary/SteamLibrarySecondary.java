@@ -3,7 +3,7 @@ package components.steamLibrary;
 import components.map.Map;
 
 /**
- * Layered implementations of secondary methods for {@code SteamLibrary}.
+ * Layered implementations of secondary methods for {@code SteamLibrarySecondary}.
  */
 public abstract class SteamLibrarySecondary implements SteamLibrary {
 
