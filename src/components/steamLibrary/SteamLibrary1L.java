@@ -86,7 +86,9 @@ public class SteamLibrary1L extends SteamLibrarySecondary{
         assert this.conventionHolds();
     }
 
-
+    /*
+     * Kernal methods
+     */
     @Override
     public Pair<String, Integer> removeAny() {
 
@@ -94,17 +96,24 @@ public class SteamLibrary1L extends SteamLibrarySecondary{
 
     @Override
     public void addGame(String title) {
-
+    assert title != null : "Violation of: title is not null";
+    assert !this.rep.hasKey(title) : "Violation of: title is not in this";
+         this.rep.add(title, 0);
     }
 
     @Override
     public void removeGame(String title) {
-
+        this.rep.remove(title);
     }
 
     @Override
     public void addPlaytime(String title, int minutes) {
+        assert title != null : "Violation of: title is not null";
+        assert this.rep.hasKey(title) : "Violation of: title is in this";
+        assert minutes >= 0 : "Violation of: minutes >= 0";
 
+        int currentTime = this.rep.value(title);
+        this.rep.replaceValue(title, currentTime + minutes);
     }
 
     @Override
