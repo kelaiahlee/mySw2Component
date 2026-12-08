@@ -3,7 +3,7 @@ package components.steamLibrary;
 import components.map.Map;
 
 /**
- * Layered implementations of secondary methods for {@code NaturalNumber}.
+ * Layered implementations of secondary methods for {@code SteamLibrary}.
  */
 public abstract class SteamLibrarySecondary implements SteamLibrary {
 
@@ -31,11 +31,11 @@ public abstract class SteamLibrarySecondary implements SteamLibrary {
 
             while (this.size() > 0) {
                 Map.Pair<String, Integer> game = this.removeAny();
-                if (game.value() > playedMinutes) {
+                if (game.value() > playedMinutes) { //finding max gameTime
                     playedMinutes = game.value();
                     playedMost = game.key();
                 }
-                temp.addGame(game.key());
+                temp.addGame(game.key()); //restoring
                 temp.addPlaytime(game.key(), game.value());
             }
             this.transferFrom(temp);
