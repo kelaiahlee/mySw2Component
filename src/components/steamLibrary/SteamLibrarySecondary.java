@@ -41,4 +41,23 @@ public abstract class SteamLibrarySecondary implements SteamLibrary {
             this.transferFrom(temp);
             return playedMost;
         }
+
+
+    @Override
+    public void merge(SteamLibrary other) {
+        assert other != null : "Violation of: other is not null";
+        assert other != this : "Violation of: other is not this";
+        //if the current library already contains game,
+        // add the other playtime to its existing playtime
+        
+        while (other.size() > 0) {
+            Map.Pair<String, Integer> game = other.removeAny();
+            if (this.contains(game.key())) {
+                this.addPlaytime(game.key(), game.value());
+            } else {
+                this.addGame(game.key());
+                this.addPlaytime(game.key(), game.value());
+            }
+        }
+    }
 }
