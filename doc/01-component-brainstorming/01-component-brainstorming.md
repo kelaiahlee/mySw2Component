@@ -137,28 +137,43 @@ will likely refine your design to make your implementation easier to use.
         accumulates distance skated and records the tricks landed during that session. With
         this design it would be possible for rollerskaters to track how many miles skated.
   - **Kernel Methods**:
-    - 
+    - void addDistance(double miles): adds miles to the distance skated in this
+      double totalDistance(): reports the total distance skated in this
+      void recordTrick(String name): records one landing of the trick name in this
+      int trickCount(String name): reports how many times name was landed in this
   - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+    - double averageSpeed(double hours): reports totalDistance divided by hours
+      String mostLandedTrick(): returns the name of the trick landed most often in this
+      int totalTricks(): reports the total number of tricks landed across all trick names in this
+      void combine(RollerSkateSession other): adds the distance and tricks of other into this
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - i dont know
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - maybe, because the trick counts could map a trickname to a count, but
+      the kernal methods i have only take string int and double
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - i dont know
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - yes the kernal methods let me read and add distance and record trick counts.
+        combine for example, can iterate others tricks, calling recordTrick on
+        on this
 
-- Component Design #2: <!-- TODO: give component a name then delete this comment -->
+- Component Design #2: SteamLibrary
   - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
+    - The purpose of this component is to model a collection of video games
+      along with the playtime accumulated for each game.
   - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
+    - void addGame(String title): adds the game title to this with zero playtime
+      void removeGame(String title): removes the game title from this
+      void addPlaytime(String title, int minutes): adds minutes of playtime to the game title in this
+      int playtime(String title): reports the playtime of the game title in this
+      boolean contains(String title): reports whether title is in this
+      int size(): reports the number of games in this
   - **Secondary Methods**:
     - <!-- TODO: list secondary methods then delete this comment -->
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
