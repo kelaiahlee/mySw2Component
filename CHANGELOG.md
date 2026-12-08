@@ -25,3 +25,14 @@ the following form: YYYY.0M.0D.
 - removed comments as i went
 - removed the wrong interface file
 - removed comments that somehow came back on the file after new  branch creation
+
+
+## [2026.08.12]
+
+### Started
+- the secondaryjava file
+- part4 of the assignment
+
+## Added
+
+## Removed
