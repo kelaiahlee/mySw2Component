@@ -2,41 +2,14 @@
 
 - **Name**: Kelaiah Evans
 - **Dot Number**: evans.3211
-- **Due Date**: 12/9 11:59pm
+- **Due Date**: 12/9 @ 11:59pm
 
 
-## Assignment Rubric: 10 Points
+I think that I will choose the steam library design. Since I am starting
+this project pretty late, I thought this one would not be too complicated to finish.
+I have a passion for games and just recently bought Final Fantasty 7 remake on steam,
+so I choose this :)
 
-Below is further rationale/explanation for the rubric items above:
-
-1. The choice of design to implement must be justified by considering
-   a variety of real-world factors. It is okay to say that you selected a
-   particular design because you do not know which design is best. We will
-   provide a space for you to justify your selection below.
-2. The implementation must show off a range of methods on some
-   representation to demonstrate feasibility of the overall design. Ideally,
-   these methods should be significantly different. For example, don't implement
-   only getters. Try to show the extent of the work that would be needed to
-   implement the entire design.
-3. The implementation must include a main method that constructs the
-   component and uses it in a variety of use cases. Part of a proof-of-concept
-   is showing the client view. At this stage, we care less about the actual
-   implementation and more about whether a client would actually want to use it.
-
-
-<!-- TODO: briefly argue your choice of design or design something
-new; then delete this comment -->
-
-> Once you've argued your choice of design, make a branch in your new repo called
-> something like `proof-of-concept`. There are many ways to do this, but my
-> preference is to use GitHub Desktop. From there, you can click the `Branch`
-> tab, select `New branch`, and name your new branch. Alternatively, VSCode has
-> its own GUI for git. You can also make use of the command line directly in
-> VSCode to run git commands. It's entirely up to you. Regardless of your choice,
-> we'll want a branch that you can later make a pull request from with all
-> your changes.
-
-<!-- TODO: make a new branch from main then delete this comment -->
 
 ## Assignment Tasks
 
@@ -55,104 +28,3 @@ that at this point.
 
 When you're ready to start, create a Java file anywhere in `src` and begin
 coding. See the submission directions below when you're ready to submit.
-
-## Post-Assignment
-
-The following sections detail everything that you should do once you've
-completed the assignment.
-
-### Changelog
-
-<!-- TODO: update CHANGELOG then delete this comment -->
-
-At the end of every assignment, you should update the
-[CHANGELOG.md](../../CHANGELOG.md) file found in the root of the project folder.
-Here's what I would expect to see at the minimum:
-
-```markdown
-# Changelog
-
-All notable changes to this project will be documented in this file.
-
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Calendar Versioning](https://calver.org/) of
-the following form: YYYY.0M.0D.
-
-## YYYY.MM.DD
-
-### Added
-
-- Designed a proof of concept for <!-- insert name of component here --> component
-
-### Updated
-
-- Changed design to include ...
-
-```
-
-Here `YYYY.MM.DD` would be the date of your submission, such as 2024.04.21.
-
-You may notice that things are nicely linked in the root CHANGELOG. If you'd
-like to accomplish that, you will need to make GitHub releases after each pull
-request merge (or at least tag your commits). This is not required.
-
-### Submission
-
-<!-- TODO: read the submission instructions then delete this comment -->
-
-Assuming that your project is in a GitHub repo somewhere and your changes are on
-a proof-of-concept branch, then what we'll want you to do is create a pull
-request of all your changes. Pull requests are pretty easy to make if you're
-using GitHub Desktop. Just click the `Branch` tab and select
-`Create pull request`. This should pull up your browser with the pull request
-form ready to complete. Give your pull request a good title like "Completed Part
-2 of the Portfolio Project" and briefly describe what you've done. Then, click
-"Create pull request".
-
-If all goes well, you should have a pull request that you can submit to Carmen
-via its URL. The URL should be in the form:
-`https://github.com/username/repo-name/pull/#`
-
-**Note**: you are the owner of the repo, so you are not required to wait for
-feedback before merging. After all, the main purpose of the pull request is to
-put all your changes in once place for a code review. However, I highly
-recommend keeping the pull request open until at least a peer has had a chance
-to look over your changes. Otherwise, you defer needed changes to later pull
-requests, which could sacrifice the overall quality of your work or result in
-major rework.
-
-<!-- TODO: paste the URL to Carmen then delete this comment -->
-
-### Peer Review
-
-Following the completion of this assignment, you will be assigned three
-students' assignments for review. Your job is to assess how comfortable you
-are with your peer's proof-of-concept. In other words, do you think they've
-demonstrated enough that you're confident they could complete their design
-according to our discipline.
-
-When reviewing your peers' assignments, please treat them with respect.
-Note also that we can see your comments, which could help your case if you're
-looking to become a grader. Ultimately, we recommend using the following
-feedback rubric to ensure that your feedback is both helpful and respectful
-(you may want to render the markdown as HTML or a PDF to read this rubric as a
-table).
-
-| Criteria of Constructive Feedback | Missing                                                                                                                           | Developing                                                                                                                                                                                                                                | Meeting                                                                                                                                                               |
-| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Specific                          | All feedback is general (not specific)                                                                                            | Some (but not all) feedback is specific and some examples may be provided.                                                                                                                                                                | All feedback is specific, with examples provided where possible                                                                                                       |
-| Actionable                        | None of the feedback provides actionable items or suggestions for improvement                                                     | Some feedback provides suggestions for improvement, while some do not                                                                                                                                                                     | All (or nearly all) feedback is actionable; most criticisms are followed by suggestions for improvement                                                               |
-| Prioritized                       | Feedback provides only major or minor concerns, but not both. Major and minar concerns are not labeled or feedback is unorganized | Feedback provides both major and minor concerns, but it is not clear which is which and/or the feedback is not as well organized as it could be                                                                                           | Feedback clearly labels major and minor concerns. Feedback is organized in a way that allows the reader to easily understand which points to prioritize in a revision |
-| Balanced                          | Feedback describes either strengths or areas of improvement, but not both                                                         | Feedback describes both strengths and areas for improvement, but it is more heavily weighted towards one or the other, and/or descusses both but does not clearly identify which part of the feedback is a strength/area for improvement  | Feedback provides balanced discussion of the document's strengths and areas for improvement. It is clear which piece of feedback is which                             |
-| Tactful                           | Overall tone and language are not appropriate (e.g., not considerate, could be interpreted as personal criticism or attack)       | Overall feedback tone and language are general positive, tactul, and non-threatening, but one or more feedback comments could be interpretted as not tactful and/or feedback leans toward personal criticism, not focused on the document | Feedback tone and language are positive, tactful, and non-threatening. Feedback addesses the document, not the writer                                                 |
-
-### Assignment Feedback
-
-If you'd like to give feedback for this assignment (or any assignment, really),
-make use of [this survey][survey]. Your feedback helps make assignments
-better for future students.
-
-<!-- TODO: follow the link to share your feedback then delete this comment -->
-
-[pottery-fails]: https://www.youtube.com/shorts/Kqb9l113F_0?feature=share
-[survey]: https://forms.gle/dumXHo6A4Enucdkq9

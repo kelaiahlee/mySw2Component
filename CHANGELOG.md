@@ -15,17 +15,13 @@ the following form: YYYY.0M.0D.
 ### Added
 
 - answers to code questions
+-designed the hierchy tree for 03
 
 ### Removed
 
 - Removed old stuff in changelog file
 - removed comments as i went
-
-### Not Fixed
-- i have no idea how to put the previous commits on main to here, I
-started without reading the part about creating a new branch..
-
-
+- removed comments that somehow came back on the file after new  branch creation
 ## YYYY.MM.DD
 
 ### Added
