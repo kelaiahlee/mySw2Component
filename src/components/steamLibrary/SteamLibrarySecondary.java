@@ -49,7 +49,7 @@ public abstract class SteamLibrarySecondary implements SteamLibrary {
         assert other != this : "Violation of: other is not this";
         //if the current library already contains game,
         // add the other playtime to its existing playtime
-        
+
         while (other.size() > 0) {
             Map.Pair<String, Integer> game = other.removeAny();
             if (this.contains(game.key())) {

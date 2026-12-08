@@ -33,6 +33,9 @@ the following form: YYYY.0M.0D.
 - the secondaryjava file
 - part4 of the assignment
 
+### Fixed
+- checkstyle spacing
+
 ## Added
 -removeAny in the kernal to look at game,time pairs
 - finished intTotalPlayTime method in kernal
