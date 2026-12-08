@@ -21,6 +21,11 @@ the following form: YYYY.0M.0D.
 - Removed old stuff in changelog file
 - removed comments as i went
 
+### Not Fixed
+- i have no idea how to put the previous commits on main to here, I
+started without reading the part about creating a new branch..
+
+
 ## YYYY.MM.DD
 
 ### Added
