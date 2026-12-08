@@ -1,4 +1,5 @@
 package components.steamLibrary;
+import components.map.Map;
 import components.standard.Standard;
 
 /**
@@ -7,6 +8,22 @@ import components.standard.Standard;
  *
  */
 public interface SteamLibraryKernel extends Standard<SteamLibrary> {
+
+    /**
+     * Removes and returns a game from {@code this}, whose first component is
+     * the title and whose second component is the games playtime in mins.
+     *
+     * @return a {@code Map.Pair} holding the removed game's title (key) and its
+     *         playtime (value)
+     * @updates this
+     * @requires this is not empty
+     * @ensures <pre>
+     * removeAny.key was a game in #this with playtime removeAny.value and
+     * this = #this with that game removed
+     * </pre>
+     */
+    Map.Pair<String, Integer> removeAny();
+
 
     /**
      * Adds the game {@code title} to {@code this} with zero playtime.
@@ -41,7 +58,7 @@ public interface SteamLibraryKernel extends Standard<SteamLibrary> {
      * @updates this
      * @requires title is in DOMAIN(this) and minutes >= 0
      * @ensures <pre>
-     * this = #this + minutes)}
+     * this = #this + minutes
      * </pre>
      */
     void addPlaytime(String title, int minutes);
