@@ -43,6 +43,7 @@ the following form: YYYY.0M.0D.
 - finsihed merge method in kernal
 - finsihed toString method in kernal
 - finsihed equals method
+- set up base file for proof of concept
 ## Removed
 
 - referenced {@code naturalnumber} and replaced it with my component
