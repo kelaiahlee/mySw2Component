@@ -1,5 +1,10 @@
 package components.steamLibrary;
 
-public class SteamLibrarySecondary {
+/**
+ * Layered implementations of secondary methods for {@code NaturalNumber}.
+ */
+public abstract class SteamLibrarySecondary implements SteamLibrary {
+
+
     
 }

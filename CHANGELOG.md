@@ -16,19 +16,12 @@ the following form: YYYY.0M.0D.
 
 - answers to code questions
 -designed the hierchy tree for 03
+-files for steamLibrary, SteamLibrarySecondary, SteamLibraryKernal, etc
+-completed the kernal methods and the steamLibrary method headers
 
 ### Removed
 
 - Removed old stuff in changelog file
 - removed comments as i went
+- removed the wrong interface file
 - removed comments that somehow came back on the file after new  branch creation
-## YYYY.MM.DD
-
-### Added
-
-- Designed a <!-- insert name of component 1 here --> component
-- Designed a <!-- insert name of component 2 here --> component
-- Designed a <!-- insert name of component 3 here --> component
-```
-
-Here `YYYY.MM.DD` would be the date of your submission, such as 2024.04.21.
