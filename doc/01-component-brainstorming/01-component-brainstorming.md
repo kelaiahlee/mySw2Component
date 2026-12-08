@@ -1,69 +1,11 @@
 # Portfolio Part 1: Component Brainstorming
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) then delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) then delete this comment -->
-- **Due Date**: <!-- TODO: fill with due date and time (e.g., 10/17 @ 3:10 PM EST) then delete this comment -->
+- **Name**: Kelaiah Evans
+- **Dot Number**: evans.3211
+- **Due Date**: 12/9 @ 3:10 PM EST?
 
-## Assignment Overview
 
-<!-- TODO: read the assignment overview then delete this comment -->
 
-The overall goal of the portfolio project is to have you design and implement
-your own OSU component. There are no limits to what you choose to design and
-implement, but your component must fit within the constraints of our software
-sequence discipline. In other words, the component must extend from Standard and
-must include both a kernel and a secondary interface.
-
-Because this is a daunting project, we will be providing you with a series of
-activities to aid in your design decisions. For example, the point of this
-assignment is to help you brainstorm a few possible components and get some
-feedback. For each of these components, you will need to specify the high-level
-design in terms of the software sequence discipline. In other words, you will
-describe a component, select a few kernel methods for your component, and select
-a few secondary methods to layer on top of your kernel methods.
-
-You are not required to specify contracts at this time. However, you are welcome
-to be as detailed as you'd like. More detail means you will be able to get more
-detailed feedback, which may help you decide which component to ultimately
-implement.
-
-## Assignment Checklist
-
-<!-- TODO: browse the checklist then delete this comment -->
-
-To be sure you have completed everything on this assignment, we have littered
-this document with TODO comments. You can browse all of them in VSCode by
-opening the TODOs window from the sidebar. The icon looks like a tree and will
-likely have a large number next to it indicating the number of TODOS. You'll
-chip away at that number over the course of the semester. However, if you'd
-like to remove this number, you can disable it by removing the following
-line from the `settings.json` file:
-
-```json
-"todo-tree.general.showActivityBarBadge": true,
-```
-
-Which is not to be confused with the following setting that adds the counts
-to the tree diagram (you may remove this one as well):
-
-```json
-"todo-tree.tree.showCountsInTree": true,
-```
-
-## Assignment Learning Objectives
-
-<!-- TODO: read the assignment learning objectives then delete this comment -->
-
-Without learning objectives, there really is no clear reason why a particular
-assessment or activity exists. Therefore, to be completely transparent, here is
-what we're hoping you will learn through this particular aspect of the portfolio
-project. Specifically, students should be able to:
-
-1. Integrate their areas of interest in their personal lives and/or careers with
-   their knowledge of software design
-2. Determine the achievablility of a software design given time constraints
-3. Design high-level software components following the software sequence
-   discipline
 
 ## Assignment Rubric: 10 Points
 
@@ -112,34 +54,12 @@ the magnifying glass icon in the upper-right corner or pressing CTRL+K and
 then V. This kind of button combination is called a chord, for whatever
 reason -->
 
-## Assignment
+I have interests in pc's, gaming, and rollerskating. I love playing video games
+everyday after class (if i even can with how much time school takes up), and then
+if it isnt too late, hopping on my rollerskates and skating near connecting grounds.
+I also love to draw digitally and watch anime. I hope I can secure an internship this summer
+or the next that goes into IT design, software engineering, or data analytics.
 
-<!-- TODO: read the assignment section then delete this comment -->
-
-As previously stated, you are tasked with brainstorming 3 possible components.
-To aid you in this process, we have provided [some example components][example-components]
-that may help you in your brainstorming. All of these components were made at
-some point by one of your peers, so you should feel confident that you can
-accomplish any of them.
-
-<!-- TODO: browse the list of possible projects then delete this comment -->
-
-There is no requirement that you use any of the components listed above.
-If you want to model something else, go for it! Very common early object
-projects usually attempt to model real-world systems like banks, cars,
-etc. Make of this whatever seems interesting to you, and keep in mind that
-you're just brainstorming right now. You do not have to commit to anything.
-
-**Note**: Sometimes students will already know what they want to design
-and will feel forced to make one-off designs for components they'll never
-build. If that's you, you may submit three different designs for the same
-component (rather than three different components). This will strengthen your
-final design because you'll have an opportunity to think about different ways of
-organizing the API. As an example, later in the course, you will see a tree
-component that doesn't work by accessing the children through aliases but rather
-by assembling and disassembling the tree. You will also see a variety of
-list-like components that have different ways of manipulating the data. Think
-about different ways you might allow a client to manipulate your component.
 
 ### Example Component
 
@@ -211,11 +131,13 @@ will likely refine your design to make your implementation easier to use.
 
 > Please use this section to share your designs.
 
-- Component Design #1: <!-- TODO: give component a name then delete this comment -->
+- Component Design #1: RollerSkates
   - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
+      - The purpose of this component is to model a roller skating/blading session that
+        accumulates distance skated and records the tricks landed during that session. With
+        this design it would be possible for rollerskaters to track how many miles skated.
   - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
+    - 
   - **Secondary Methods**:
     - <!-- TODO: list secondary methods then delete this comment -->
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
