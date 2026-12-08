@@ -7,6 +7,35 @@ import components.map.Map;
  */
 public abstract class SteamLibrarySecondary implements SteamLibrary {
 
+    /*
+    * Public members ---------------------------------------------------------
+    */
+
+    /*
+    * Common methods (from Object) -------------------------------------------
+    */
+
+    @Override
+    public String toString() {
+        String result = "{";
+        SteamLibrary temp = this.newInstance();
+
+        while (this.size() > 0) {
+            Map.Pair<String, Integer> game = this.removeAny();
+            result += "(" + game.key() + ", " + game.value() + ")"; //builds map rep
+
+            if (this.size() > 0) { //another check to add a comma
+                result += ", ";
+            }
+            temp.addGame(game.key());
+            temp.addPlaytime(game.key(), game.value());
+        }
+        this.transferFrom(temp);
+        return result + "}";
+    }
+
+
+
     @Override
     public int totalPlaytime() {
         int total = 0;
