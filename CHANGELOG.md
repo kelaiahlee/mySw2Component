@@ -20,7 +20,7 @@ the following form: YYYY.0M.0D.
 
 - Removed old stuff in changelog file
 - removed comments as i went
-
+- removed comments that somehow came back on the file after new  branch creation
 ## YYYY.MM.DD
 
 ### Added
