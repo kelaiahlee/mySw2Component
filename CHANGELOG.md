@@ -34,5 +34,6 @@ the following form: YYYY.0M.0D.
 - part4 of the assignment
 
 ## Added
+-removeAny in the kernal to look at game,time pairs
 
 ## Removed
