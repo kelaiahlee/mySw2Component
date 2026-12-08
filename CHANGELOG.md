@@ -35,6 +35,7 @@ the following form: YYYY.0M.0D.
 
 ### Fixed
 - checkstyle spacing
+- adjusted method order
 
 ## Added
 -removeAny in the kernal to look at game,time pairs
@@ -45,9 +46,12 @@ the following form: YYYY.0M.0D.
 - finsihed equals method
 - set up base file for proof of concept
 - set up  file for steamLibrary1L
+- began steamLibrary1L method code
+- created convention and correspondence clause
 ## Removed
 
 - referenced {@code naturalnumber} and replaced it with my component
+- newInstance at bottom and but at top of file
 
 ### jsut a reminder
 - stil have to finish steamLibrary1L, and make a file to showcase

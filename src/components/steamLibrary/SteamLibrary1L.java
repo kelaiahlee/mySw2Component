@@ -35,7 +35,56 @@ public class SteamLibrary1L extends SteamLibrarySecondary{
         this.rep = new Map1L<String, Integer>();
     }
 
+    /*
+    * Constructors ------------------------------------------------------
+    */
 
+    /**
+    * No-argument constructor.
+    */
+    public SteamLibrary1L() {
+        this.createNewRep();
+    }
+
+    /*
+    * Standard methods --------------------------------------------------
+    */
+   //note, reference list file
+
+
+    /**
+     * Checks whether the representation convention holds.
+     *
+     * @return true if the representation convention holds
+     */
+    private boolean conventionHolds() {
+        boolean holds = this.rep != null;
+        if (holds) {
+            for (Map.Pair<String, Integer> game : this.rep) {
+                if (game.key() == null || game.value() == null
+                        || game.value() < 0) {
+                    holds = false;
+                }
+            }
+        }
+        return holds;
+    }
+
+    @Override
+    public final SteamLibrary newInstance() {
+        try {
+            return this.getClass().getConstructor().newInstance();
+        } catch (ReflectiveOperationException e) {
+            throw new AssertionError(
+                    "Cannot construct object of type " + this.getClass());
+        }
+    }
+
+    @Override
+    public final void clear() {
+        this.createNewRep();
+        assert this.conventionHolds();
+    }
 
 
     @Override
@@ -70,16 +119,6 @@ public class SteamLibrary1L extends SteamLibrarySecondary{
 
     @Override
     public int size() {
-
-    }
-
-    @Override
-    public void clear() {
-
-    }
-
-    @Override
-    public SteamLibrary newInstance() {
 
     }
 
