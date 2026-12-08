@@ -4,42 +4,6 @@
 - **Dot Number**: evans.3211
 - **Due Date**: 12/9 @ 3:10 PM EST?
 
-
-
-
-## Assignment Rubric: 10 Points
-
-<!-- TODO: read the assignment rubric then delete this comment -->
-
-Again, to be completely transparent, most of the portfolio project, except the
-final submission, is designed as a formative assessment. Formative assessments
-are meant to provide ongoing feedback in the learning process. Therefore,
-the rubric is designed to assess the learning objectives *directly* in a way
-that is low stakes—meaning you shouldn't have to worry about the grade. Just
-do good work.
-
-| Learning Objective                                                                                        | Subcategory                 | Weight | Missing                                                     | Beginning                                                                              | Developing                                                                                     | Meeting                                                                                 |
-| --------------------------------------------------------------------------------------------------------- | --------------------------- | ------ | ----------------------------------------------------------- | -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| Students should be able to identify their values, interests, and/or goals as they relate to their designs | Metacognitive Memory        | 3      | (0) No attempt to summarize values, interests, and/or goals | (1) A brief description of values, interests, and/or goals is provided but lacks depth | (2) A description of values, interests, and/or goals is provided by are not related to designs | (3) A description of values, interests, and/or goals is provided and relates to designs |
-| Students should be able to predict the feasibility of their designs                                       | Metacognitive Understanding | 3      | (0) No attempt to design components that are feasible       | (1) At least one component is feasible                                                 | (2) At least two components are feasible                                                       | (3) All three components are feasible                                                   |
-| Students should be able to use the OSU discipline in all three designs                                    | Metacognitive Application   | 4      | (0) No attempt to follow the OSU discipline in designs      | (1) At least one design follows the OSU discipline                                     | (3) At least two designs follow the OSU discipline                                             | (4) All three designs follow the OSU discipline                                         |
-
-Below is further rationale/explanation for the rubric items above:
-
-1. Each design must align with your personal values and long-term
-   goals. Because the goal of this project is to help your build out a
-   portfolio, you really ought to care about what you're designing. We'll give
-   you a chance to share your personal values, interests, and long-term goals
-   below.
-2. Each design must be achievable over the course of a single
-   semester. Don't be afraid to design something very small. There is no shame
-   in keeping it simple.
-3. Each design must fit within the software sequence discipline. In
-   other words, your design should expect to inherit from Standard, and it
-   should contain both kernel and secondary methods. Also, null and aliasing
-   must be avoided, when possible. The methods themselves must also be in
-   justifiable locations, such as kernel or secondary.
-
 ## Pre-Assignment
 
 > Before you jump in, we want you to take a moment to share your interests
@@ -48,84 +12,11 @@ Below is further rationale/explanation for the rubric items above:
 > brainstorming. Plus it helps us get to know you better! Feel free to share
 > images in this section.
 
-<!-- TODO: briefly talk about your interests then delete this comment.
-Also, protip: you can preview what your response looks like by hitting
-the magnifying glass icon in the upper-right corner or pressing CTRL+K and
-then V. This kind of button combination is called a chord, for whatever
-reason -->
-
 I have interests in pc's, gaming, and rollerskating. I love playing video games
 everyday after class (if i even can with how much time school takes up), and then
 if it isnt too late, hopping on my rollerskates and skating near connecting grounds.
 I also love to draw digitally and watch anime. I hope I can secure an internship this summer
 or the next that goes into IT design, software engineering, or data analytics.
-
-
-### Example Component
-
-<!-- TODO: review this example component then delete this comment -->
-
-To help you brainstorm a few components, we've provided an example below of a
-component you already know well: NaturalNumber. We highly recommend that you
-mirror the formatting as close as possible in your designs. By following this
-format, we can be more confident that your designs will be possible.
-
-- Example Component: `NaturalNumber`
-  - **Description**:
-    - The purpose of this component is to model a non-negative
-      integer. Our intent with this design was to keep a simple kernel that
-      provides the minimum functionality needed to represent a natural number.
-      Then, we provide more complex mathematical operations in the secondary
-      interface.
-  - **Kernel Methods**:
-    - `void multiplyBy10(int k)`: multiplies `this` by 10 and adds `k`
-    - `int divideBy10()`: divides `this` by 10 and reports the remainder
-    - `boolean isZero()`: reports whether `this` is zero
-  - **Secondary Methods**:
-    - `void add(NaturalNumber n)`: adds `n` to `this`
-    - `void subtract(NaturalNumber n)`: subtracts `n` from `this`
-    - `void multiply(NaturalNumber n)`: multiplies `this` by `n`
-    - `NaturalNumber divide(NaturalNumber n)`: divides `this` by `n`, returning
-      the remainder
-    - ...
-  - **Additional Considerations** (*note*: "I don't know" is an acceptable
-    answer for each of the following questions):
-    - Would this component be mutable? Answer and explain:
-      - Yes, basically all OSU components have to be mutable as long as they
-        inherit from Standard. `clear`, `newInstance`, and `transferFrom` all
-        mutate `this`.
-    - Would this component rely on any internal classes (e.g., `Map.Pair`)?
-      Answer and explain:
-      - No. All methods work with integers or other NaturalNumbers.
-    - Would this component need any enums or constants (e.g.,
-      `Program.Instruction`)? Answer and explain:
-      - Yes. NaturalNumber is base 10, and we track that in a constant called
-          `RADIX`.
-    - Can you implement your secondary methods using your kernel methods?
-      Answer, explain, and give at least one example:
-      - Yes. The kernel methods `multiplyBy10` and `divideBy10` can be used to
-        manipulate our natural number as needed. For example, to implement
-        `increment`, we can trim the last digit off with `divideBy10`, add 1 to
-        it, verify that the digit hasn't overflown, and multiply the digit back.
-        If the digit overflows, we reset it to zero and recursively call
-        `increment`.
-
-Keep in mind that the general idea when putting together these layered designs
-is to put the minimal implementation in the kernel. In this case, the kernel is
-only responsible for manipulating a digit at a time in the number. The secondary
-methods use these manipulations to perform more complex operations like
-adding two numbers together.
-
-Also, keep in mind that we don't know the underlying implementation. It would be
-completely reasonable to create a `NaturalNumber1L` class which layers the
-kernel on top of the existing `BigInteger` class in Java. It would also be
-reasonable to implement `NaturalNumber2` on top of `String` as seen in
-Project 2. Do not worry about your implementations at this time.
-
-On top of everything above, there is no expectation that you have a perfect
-design. Part of the goal of this project is to have you actually use your
-component once it's implemented to do something interesting. At which point, you
-will likely refine your design to make your implementation easier to use.
 
 ### Component Designs
 
@@ -175,85 +66,60 @@ will likely refine your design to make your implementation easier to use.
       boolean contains(String title): reports whether title is in this
       int size(): reports the number of games in this
   - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+    - int totalPlaytime(): reports the sum of playtime across all games in this
+      String mostPlayed(): returns the title of the game with the greatest playtime in this
+      void merge(SteamLibrary other): adds the games and playtime of other into this
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - yes because values change and can be edited.
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - yes map would be useful to keep playtime and game together
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - i dont know
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. The kernel allows reading each game's playtime.
+        For example, mostPlayed iterates the games, calls playtime on each,
+        and returns the title holding the running maximum.
 
-- Component Design #3: <!-- TODO: give component a name then delete this comment -->
+- Component Design #3: StateOfPlay
   - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
+    - models the current input state of a game controller: which buttons are
+      held down and how many times each button has been pressed overall
   - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
+    - void press(String button): marks button as held down in this and increments its press count
+      void release(String button): marks button as no longer held down in this
+      boolean isPressed(String button): reports whether button is currently held down in this
+      int pressCount(String button): reports how many times button has been pressed in this
   - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+    - boolean isCombo(Set<String> buttons): reports whether every button in buttons is currently held down in this
+      int totalPresses(): reports the sum of press counts across all buttons in this
+      String mostUsedButton(): returns the button with the greatest press count in this
+      void releaseAll(): releases every currently held button in this
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - i dont know
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - i dont know
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - i dont know
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - yes because the kernal has held state and counts for how many times
+      a button is pressed. For example, isCombo returns false when isPressed
+      is not valid
 
 ## Post-Assignment
 
 The following sections detail everything that you should do once you've
 completed the assignment.
 
-### Changelog
-
-<!-- TODO: create CHANGELOG then delete this comment -->
-
-At the end of every assignment, you should update the
-[CHANGELOG.md](../../CHANGELOG.md) file found in the root of the project folder.
-Since this is likely the first time you've done this, we would recommend
-browsing the existing file. It includes all of the changes made to the portfolio
-project template. When you're ready, you should delete this file and start your
-own. Here's what I would expect to see at the minimum:
-
-```markdown
-# Changelog
-
-All notable changes to this project will be documented in this file.
-
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Calendar Versioning](https://calver.org/) of
-the following form: YYYY.0M.0D.
-
-## YYYY.MM.DD
-
-### Added
-
-- Designed a <!-- insert name of component 1 here --> component
-- Designed a <!-- insert name of component 2 here --> component
-- Designed a <!-- insert name of component 3 here --> component
-```
-
-Here `YYYY.MM.DD` would be the date of your submission, such as 2024.04.21.
-
-You may notice that things are nicely linked in the root CHANGELOG. If you'd
-like to accomplish that, you will need to make GitHub releases after each pull
-request merge (or at least tag your commits). This is not required.
-
-In the future, the CHANGELOG will be used to document changes in your
-designs, so we can gauge your progress. Please keep it updated at each stage
-of development.
 
 ### Submission
 
@@ -269,28 +135,6 @@ you have to submit any PDFs.
 
 <!-- TODO: upload a PDF of this document and the CHANGELOG to Carmen then delete this comment -->
 
-### Peer Review
-
-<!-- TODO: review the peer review guidelines then delete this comment -->
-
-Following the completion of this assignment, you will be assigned three
-students' component brainstorming assignments for review. Your job during the
-peer review process is to help your peers flesh out their designs. Specifically,
-you should be helping them determine which of their designs would be most
-practical to complete this semester. When reviewing your peers' assignments,
-please treat them with respect. Note also that we can see your comments, which
-could help your case if you're looking to become a grader. Ultimately, we
-recommend using the following feedback rubric to ensure that your feedback is
-both helpful and respectful (you may want to render the markdown as HTML or a
-PDF to read this rubric as a table).
-
-| Criteria of Constructive Feedback | Missing                                                                                                                           | Developing                                                                                                                                                                                                                                | Meeting                                                                                                                                                               |
-| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Specific                          | All feedback is general (not specific)                                                                                            | Some (but not all) feedback is specific and some examples may be provided.                                                                                                                                                                | All feedback is specific, with examples provided where possible                                                                                                       |
-| Actionable                        | None of the feedback provides actionable items or suggestions for improvement                                                     | Some feedback provides suggestions for improvement, while some do not                                                                                                                                                                     | All (or nearly all) feedback is actionable; most criticisms are followed by suggestions for improvement                                                               |
-| Prioritized                       | Feedback provides only major or minor concerns, but not both. Major and minar concerns are not labeled or feedback is unorganized | Feedback provides both major and minor concerns, but it is not clear which is which and/or the feedback is not as well organized as it could be                                                                                           | Feedback clearly labels major and minor concerns. Feedback is organized in a way that allows the reader to easily understand which points to prioritize in a revision |
-| Balanced                          | Feedback describes either strengths or areas of improvement, but not both                                                         | Feedback describes both strengths and areas for improvement, but it is more heavily weighted towards one or the other, and/or descusses both but does not clearly identify which part of the feedback is a strength/area for improvement  | Feedback provides balanced discussion of the document's strengths and areas for improvement. It is clear which piece of feedback is which                             |
-| Tactful                           | Overall tone and language are not appropriate (e.g., not considerate, could be interpreted as personal criticism or attack)       | Overall feedback tone and language are general positive, tactul, and non-threatening, but one or more feedback comments could be interpretted as not tactful and/or feedback leans toward personal criticism, not focused on the document | Feedback tone and language are positive, tactful, and non-threatening. Feedback addesses the document, not the writer                                                 |
 
 ### Assignment Feedback
 
