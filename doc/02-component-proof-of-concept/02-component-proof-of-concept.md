@@ -1,87 +1,11 @@
 # Portfolio Part 2: Component Proof-of-Concept
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) then delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) then delete this comment -->
-- **Due Date**: <!-- TODO: fill out with due date and time (e.g., 10/17 @ 3:10 PM EST) then delete this comment -->
+- **Name**: Kelaiah Evans
+- **Dot Number**: evans.3211
+- **Due Date**: 12/9 11:59pm
 
-## Assignment Overview
-
-<!-- TODO: read the assignment overview then delete this comment -->
-
-Previously, you brainstormed three ideas, and hopefully you got some feedback as
-well. However, it's impossible to know how reasonable your design actually is
-without trying to implement it. Because you're only just learning our full
-discipline, it could be a bit frustrating to work through learning the
-discipline while also trying to learn everything required to implement your
-design. As a result, we're going to briefly take the discipline out of the
-equation.
-
-In this assignment, you're job is to pick one of your ideas and create a single
-Java file that proves that your idea is reasonable. In the business world, this
-is sometimes called a Minimum Viable Product or MVP. The goal of an MVP is to
-get enough of the features of your original design implemented such that you can
-get meaningful feedback.
-
-Keep in mind that the goal is **not** to implement your entire design—just a
-piece of it, so that you are confident that it can be adapted to the OSU
-discipline. However, as before, you are welcome to be as detailed as you like.
-Because this may ultimately be something you want to share with employers,
-the more work you can put in now, the better.
-
-## Assignment Checklist
-
-<!-- TODO: browse the checklist then delete this comment -->
-
-To be sure you have completed everything on this assignment, we have littered
-this document with TODO comments. You can browse all of them in VSCode by
-opening the TODOs window from the sidebar. The icon looks like a tree and will
-likely have a large number next to it indicating the number of TODOS. You'll
-chip away at that number over the course of the semester. However, if you'd
-like to remove this number, you can disable it by removing the following
-line from the `settings.json` file:
-
-```json
-"todo-tree.general.showActivityBarBadge": true,
-```
-
-Which is not to be confused with the following setting that adds the counts
-to the tree diagram (you may remove this one as well):
-
-```json
-"todo-tree.tree.showCountsInTree": true,
-```
-
-## Assignment Learning Objectives
-
-<!-- TODO: read the assignment learning objectives then delete this comment -->
-
-Without learning objectives, there really is no clear reason why a particular
-assessment or activity exists. Therefore, to be completely transparent, here is
-what we're hoping you will learn through this particular aspect of the portfolio
-project. Specifically, students should be able to:
-
-1. Predict which design would be appropriate to move forward with given time
-   constraints, interests, and/or humility (among other real-world variables)
-2. Select appropriate methods and fields to demonstrate the achievability of
-   the proof-of-concept
-3. Assemble a minimal working implementation of one of their designs
 
 ## Assignment Rubric: 10 Points
-
-<!-- TODO: read the assignment rubric then delete this comment -->
-
-Again, to be completely transparent, most of the portfolio project, except the
-final submission, is designed as a formative assessment. Formative assessments
-are meant to provide ongoing feedback in the learning process. Therefore,
-the rubric is designed to assess the learning objectives *directly* in a way
-that is low stakes—meaning you shouldn't have to worry about the grade. Just
-do good work.
-
-| Learning Objective                                                    | Subcategory            | Weight | Missing                                             | Beginning                                                                      | Developing                                                                                                                                    | Meeting                                                                                                                  |
-| --------------------------------------------------------------------- | ---------------------- | ------ | --------------------------------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Students should be able to determine the best component to implement  | Conceptual Evaluation  | 2      | (0) No attempt is made to justify the design choice | (0.5) A brief justification is provided but lacks depth                        | (1.5) A justification is provided but only considers 1-2 factors                                                                              | (2) A justification is provided that considers a variety of real-world factors (such as the limitations of the designer) |
-| Students should be able to provide implementations of several methods | Conceptual Application | 4      | (0) No attempt is made to implement several methods | (1) Only one method is provided                                                | (3) Several methods are provided but mostly of a particular type (e.g., only kernels)                                                         | (4) A nice variety of methods are implemented proving the concept                                                        |
-| Students should be able to provide a main method proving the concept  | Conceptual Application | 4      | (0) No attempt is made to provide a main method     | (1) A main method is provided by showcases almost no behavior of the component | (3) A main method is provided but only shows off some of the provided methods OR does not do a good job of selling the value of the component | (4) A main method is provided that shows off a variety of methods for the component AND showcases the component's value  |
 
 Below is further rationale/explanation for the rubric items above:
 
@@ -99,20 +23,6 @@ Below is further rationale/explanation for the rubric items above:
    is showing the client view. At this stage, we care less about the actual
    implementation and more about whether a client would actually want to use it.
 
-## Pre-Assignment Tasks
-
-> Because choosing a design to use moving forward may present a challenge, it
-> may be a good idea to just pick one for now. There is nothing wrong with
-> creating a couple interfaces that you will scrap later. Think of this as the
-> process an artist might go through in refining their craft. For instance,
-> you might have seen [some of these pottery fails before][pottery-fails].
-> You will have to throw out some work from time to time.
->
-> With all that said, if the advice of "just pick one" isn't enough, consider
-> using the space below to pitch an argument of why you selected one design over
-> the other. Alternatively, if you hate all of your old designs, use this space
-> to create a new design. In you do end up picking one at random, you should
-> disclose that here as well.
 
 <!-- TODO: briefly argue your choice of design or design something
 new; then delete this comment -->
