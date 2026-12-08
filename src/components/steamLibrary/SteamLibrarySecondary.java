@@ -16,6 +16,40 @@ public abstract class SteamLibrarySecondary implements SteamLibrary {
     */
 
     @Override
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof SteamLibrary)) {
+            return false;
+        }
+
+        SteamLibrary other = (SteamLibrary) obj;
+
+        if (this.size() != other.size()) {
+            return false;
+        }
+
+        SteamLibrary temp = this.newInstance();
+        boolean equal = true;
+        while (this.size() > 0 && equal) {
+            Map.Pair<String, Integer> game = this.removeAny();
+
+            if (!other.contains(game.key())) { //if it doesnt contain
+                equal = false;
+            } else if (other.playtime(game.key()) != game.value()) {
+                equal = false;
+            }
+            //restore
+            temp.addGame(game.key());
+            temp.addPlaytime(game.key(), game.value());
+        }
+        this.transferFrom(temp);
+        return equal;
+    }
+
+
+    @Override
     public String toString() {
         String result = "{";
         SteamLibrary temp = this.newInstance();
@@ -34,7 +68,9 @@ public abstract class SteamLibrarySecondary implements SteamLibrary {
         return result + "}";
     }
 
-
+    /*
+     * Secondary Methods
+    */
 
     @Override
     public int totalPlaytime() {

@@ -42,6 +42,7 @@ the following form: YYYY.0M.0D.
 - finished PlayedMost in kernal
 - finsihed merge method in kernal
 - finsihed toString method in kernal
+- finsihed equals method
 ## Removed
 
 - referenced {@code naturalnumber} and replaced it with my component
