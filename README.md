@@ -1,6 +1,5 @@
 # Portfolio Project :)
 
-
 # SteamLibrary Component ＼(^ ^)／
 
 A custom software component that models a personal video game library, built
@@ -27,10 +26,6 @@ accumulated playtime in minutes. You can:
 ---
 
 ## Architecture ╰(*°▽°*)╯
-
-The component is layered exactly the way OSU designs its components, so the
-design could support multiple representations without changing a single line of
-client code.
 
 | SteamLibraryKernel.java | Kernel interface — the minimal method set |
 | SteamLibrary.java | Enhanced interface — the client-friendly methods |
