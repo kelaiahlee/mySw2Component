@@ -419,10 +419,66 @@ public abstract class SteamLibraryTest {
     * clear
     */
 
+    /**
+    * Tests clear empties a nonempty library.
+    */
+    @Test
+    public final void testClearNonempty() {
+        /*
+        *  set up variables
+        */
+        final int tombTime = 7644;
+        SteamLibrary lib = this.createFromArgs(
+                new String[] { "Horizon Zero Dawn", "Tomb Raider" },
+                 new int[] { 0, tombTime });
+        /*
+        *  call method under test
+        */
+        lib.clear();
+        assertEquals(0, lib.size());
+        assertFalse(lib.contains("Portal"));
+        assertFalse(lib.contains("Celeste"));
+    }
+
+    /**
+     * Tests clear on an already empty library.
+     */
+    @Test
+    public final void testClearEmpty() {
+        /*
+        *  set up variables
+        */
+        SteamLibrary lib = this.constructorTest();
+        /*
+        *  call method under test
+        */
+        lib.clear();
+        assertEquals(0, lib.size());
+    }
+
+
+
     /*
     * transferFrom
     */
 
+    /**
+     * Tests transferFrom moves the value and clears the source.
+     */
+    @Test
+    public final void testTransferFrom() {
+        SteamLibrary dest = this.constructorTest();
+        final int reTime = 9000;
+        final int refive = 9000;
+        SteamLibrary source = this.createFromArgs(
+                new String[] { "Re4", "Re5" }, new int[] { reTime, refive });
+        dest.transferFrom(source);
+        assertEquals(0, source.size());
+        //Destination now source
+        assertEquals(2, dest.size());
+        assertEquals(reTime, dest.playtime("Re4"));
+        assertEquals(refive, dest.playtime("Re5"));
+    }
 
     /*
     * newInstance?
