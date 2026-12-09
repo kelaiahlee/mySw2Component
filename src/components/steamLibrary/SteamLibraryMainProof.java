@@ -1,6 +1,11 @@
 package components.steamLibrary;
 
-public class SteamLibraryMainProof {
+import components.simplewriter.SimpleWriter;
+import components.simplewriter.SimpleWriter1L;
+
+
+
+public final class SteamLibraryMainProof {
 /**
      * Private constructor so this utility class cannot be instantiated.
      */
@@ -10,10 +15,16 @@ public class SteamLibraryMainProof {
     /**
      * Main method.
      *
+     * @param args
+     *      the command line arguement
      **/
+    public static void main(String[] args) {
+        SimpleWriter out = new SimpleWriter1L();
+        SteamLibrary myLibrary = new SteamLibrary1L();
 
 
-    //SteamLibrary myLibrary = new SteamLibrary1(); ??
+        //USE CASE ONE, a single player's game library and a play report
+
 
         //Add some games to the collection
         myLibrary.addGame("Final Fantasy 7 Rebirth");
@@ -29,5 +40,15 @@ public class SteamLibraryMainProof {
 
         //if player keeps grinding Stardew Valley
         myLibrary.addPlaytime("Stardew Valley", 600);  // +10 hours
+
+        out.println("Games owned: " + myLibrary.size());
+        out.println("Library: " + myLibrary);
+
+        if (myLibrary.contains("Stardew Valley")) {
+            out.println("Stardew Valley's playtime: " + myLibrary.playtime("Stardew")
+                    + " minutes");
+        }
+
+        out.close();
     }
 }
