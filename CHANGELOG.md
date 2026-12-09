@@ -61,3 +61,9 @@ the following form: YYYY.0M.0D.
 - need to do reflection
 - finish test files
 - submit
+
+
+## [2026.09.12]
+
+## Added
+- reflection summary in 06 doc
