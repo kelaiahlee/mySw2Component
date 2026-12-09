@@ -70,7 +70,8 @@ the following form: YYYY.0M.0D.
 - put code in steamLibraryTest file
 - test file comments
 - finished crearefromargs method
-
+- developed testing methods 
 ## fixed
 - fixed red erros
 - fixed where i wrote SteamLibraryTest code, it was the other file
+- testing errors

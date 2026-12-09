@@ -1,5 +1,8 @@
 package components.steamLibrary;
 import org.junit.Test;
+
+import components.map.Map;
+
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
@@ -354,7 +357,57 @@ public abstract class SteamLibraryTest {
     /*
     * removeAny
     */
+    /**
+     * Tests removeAny from a single-element library.
+     */
+    @Test
+    public final void testRemoveAnySingle() {
+        /*
+        *  set up variables
+        */
+        final int yoTime = 7500;
+        SteamLibrary lib = this.createFromArgs(new String[] { "Yotei" },
+                new int[] { yoTime });
+        /*
+        *  call method under test
+        */
+        Map.Pair<String, Integer> removed = lib.removeAny();
 
+        assertEquals("Yotei", removed.key());
+        assertEquals(Integer.valueOf(yoTime), removed.value());
+        assertEquals(0, lib.size());
+        assertFalse(lib.contains("Yotei"));
+    }
+
+    /**
+     * Tests removeAny from a multi-element library returns a valid member and
+     * shrinks the library by one.
+     */
+    @Test
+    public final void testRemoveAnyMultiple() {
+        /*
+        *  set up variables
+        */
+        final int numS = 4000;
+        final int numF = 12280;
+        SteamLibrary lib = this.createFromArgs(
+                new String[] { "Silent hill f", "Fatal Frame" }, new int[] { numS, numF});
+        /*
+        *  call method under test
+        */
+        Map.Pair<String, Integer> removed = lib.removeAny();
+        String key = removed.key();
+
+        assertTrue(key.equals("Silent hill f") || key.equals("Fatal Frame"));
+        if (key.equals("Silent hill f")) {
+            assertEquals(Integer.valueOf(numS), removed.value());
+        } else {
+            assertEquals(Integer.valueOf(numF), removed.value());
+        }
+
+        assertEquals(1, lib.size());
+        assertFalse(lib.contains(key));
+    }
 
 
     /*
