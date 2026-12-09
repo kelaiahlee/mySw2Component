@@ -54,8 +54,8 @@ public final class SteamLibraryMainProof {
         out.println("Library: " + myLibrary);
 
         if (myLibrary.contains("Stardew Valley")) {
-            out.println("Stardew Valley's playtime: " + myLibrary.playtime("Stardew")
-                    + " minutes");
+            out.println("Stardew Valley's playtime: " + myLibrary.playtime(
+                "Stardew Valley"));
         }
 
         //Summary stats across the whole library
