@@ -69,6 +69,8 @@ the following form: YYYY.0M.0D.
 - reflection summary in 06 doc
 - put code in steamLibraryTest file
 - test file comments
-## fixed
+- finished crearefromargs method
 
+## fixed
+- fixed red erros
 - fixed where i wrote SteamLibraryTest code, it was the other file
