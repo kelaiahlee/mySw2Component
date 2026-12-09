@@ -173,6 +173,105 @@ public abstract class SteamLibraryTest {
     * addPlayTime
     */
 
+    /**
+     * Tests addPlaytime adding to a game that currently has zero playtime.
+     */
+    @Test
+    public final void testAddPlaytimeFromZero() {
+        /*
+        *  set up variables
+        */
+        final int ninty = 90;
+        SteamLibrary lib = this.createFromArgs(new String[] { "Elden Ring" },
+                new int[] { 0 });
+        /*
+        *  call method under test
+        */
+        lib.addPlaytime("Elden Ring", ninty);
+        assertEquals(ninty, lib.playtime("Elden Ring"));
+    }
+
+    /**
+     * Tests addPlaytime accumulating across multiple calls.
+     */
+    @Test
+    public final void testAddPlaytimeAccumulates() {
+        /*
+        *  set up variables
+        */
+        final int fifty = 50;
+        final int twenfive = 25;
+        final int onehun = 100;
+        SteamLibrary lib = this.createFromArgs(new String[] { "Lego Batman" },
+                new int[] { fifty});
+        /*
+        *  call method under test
+        */
+        lib.addPlaytime("Lego Batman", twenfive);
+        lib.addPlaytime("Lego Batman", twenfive);
+        assertEquals(onehun, lib.playtime("Lego Batman"));
+    }
+
+    /**
+     * Tests addPlaytime of zero minutes does not change playtime.
+     */
+    @Test
+    public final void testAddPlaytimeZero() {
+        /*
+        *  set up variables
+        */
+       final int sixty = 60;
+        SteamLibrary lib = this.createFromArgs(new String[] { "Warframe" },
+                new int[] { sixty });
+        /*
+        *  call method under test
+        */
+        lib.addPlaytime("WarFrame", 0);
+        assertEquals(sixty, lib.playtime("Warframe"));
+    }
+
+
+
+    /*
+     * playTime
+     */
+
+    /**
+     * Tests playtime reports zero for a freshly added game.
+     */
+    @Test
+    public final void testPlaytimeZero() {
+        /*
+        *  set up variables
+        */
+        SteamLibrary lib = this.createFromArgs(new String[] { "Ghost Of Tsushima" },
+                new int[] { 0 });
+        /*
+        *  call method under test
+        */
+        assertEquals(0, lib.playtime("Ghost Of Tsushima"));
+    }
+
+    /**
+     * Tests playtime reports the correct nonzero value.
+     */
+    @Test
+    public final void testPlaytimeNonzero() {
+        /*
+        *  set up variables
+        */
+       final int onetwohun = 1200;
+       final int fourfive = 45;
+        SteamLibrary lib = this.createFromArgs(
+                new String[] { "Horizon Zero Dawn", "Celeste" },
+                 new int[] { onetwohun, fourfive});
+        /*
+        *  call method under test
+        */
+        assertEquals(onetwohun, lib.playtime("Horizon Zero Dawn"));
+        assertEquals(fourfive, lib.playtime("Celeste"));
+    }
+
     /*
     * contains
     */
