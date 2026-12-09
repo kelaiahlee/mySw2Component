@@ -626,6 +626,113 @@ public abstract class SteamLibraryTest {
     * merge
     */
 
+    /**
+     * Tests merge of a library with disjoint games into another.
+     */
+    @Test
+    public final void testMergeDisjoint() {
+        /*
+        * Set up variables
+        */
+        final int balTime = 7342;
+        final int starrTime = 3600;
+        SteamLibrary dest = this.createFromArgs(
+                new String[] { "Baldur's Gate 3" },
+                new int[] { balTime });
+        SteamLibrary other = this.createFromArgs(
+                new String[] { "Stardew Valley" },
+                new int[] { starrTime});
+
+        /*
+        * Call method under test
+        */
+        dest.merge(other);
+
+        assertEquals(2, dest.size());
+        assertEquals(balTime, dest.playtime("Baldur's Gate 3"));
+        assertEquals(starrTime, dest.playtime("Stardew Valley"));
+        assertEquals(0, other.size());
+    }
+
+    /**
+     * Tests merge sums playtime for games present in both libraries.
+     */
+    @Test
+    public final void testMergeOverlapping() {
+        /*
+        * Set up variables
+         */
+        final int eldTime = 6000;
+        final int eldTimeTwo = 300;
+        final int cybTime = 5430;
+        final int terTime = 4800;
+        final int size = 3;
+        final int combinedTime = 6300;
+        SteamLibrary dest = this.createFromArgs(
+                new String[] { "Elden Ring", "Terraria" },
+                new int[] { eldTime, terTime });
+        SteamLibrary other = this.createFromArgs(
+                new String[] { "Elden Ring", "Cyberpunk 2077" },
+                new int[] { eldTimeTwo, cybTime });
+
+        /*
+        * Call method under test
+        */
+        dest.merge(other);
+
+
+        assertEquals(size, dest.size());
+        assertEquals(combinedTime, dest.playtime("Elden Ring"));
+        assertEquals(terTime, dest.playtime("Terraria"));
+        assertEquals(cybTime, dest.playtime("Cyberpunk 2077"));
+        assertEquals(0, other.size());
+    }
+
+    /**
+     * Tests merge of an empty library leaves the destination unchanged.
+     */
+    @Test
+    public final void testMergeEmptyOther() {
+        /*
+         *  Set up variables
+         */
+        final int playtime = 8400;
+        SteamLibrary dest = this.createFromArgs(
+                new String[] { "Red Dead Redemption 2" },
+                new int[] { playtime });
+        SteamLibrary other = this.constructorTest();
+
+        /*
+        * Call method under test
+        */
+        dest.merge(other);
+
+
+        assertEquals(1, dest.size());
+        assertEquals(playtime, dest.playtime("Red Dead Redemption 2"));
+        assertEquals(0, other.size());
+    }
+
+    /**
+     * Tests merge of two empty libraries yields an empty library.
+     */
+    @Test
+    public final void testMergeBothEmpty() {
+        /*
+        * Set up variables
+        */
+        SteamLibrary dest = this.constructorTest();
+        SteamLibrary other = this.constructorTest();
+
+        /*
+        * Call method under test
+        */
+        dest.merge(other);
+
+        assertEquals(0, dest.size());
+        assertEquals(0, other.size());
+    }
+
     /*
     * toString
     */
