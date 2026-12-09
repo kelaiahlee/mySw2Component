@@ -226,7 +226,7 @@ public abstract class SteamLibraryTest {
         /*
         *  call method under test
         */
-        lib.addPlaytime("WarFrame", 0);
+        lib.addPlaytime("Warframe", 0);
         assertEquals(sixty, lib.playtime("Warframe"));
     }
 
@@ -272,13 +272,84 @@ public abstract class SteamLibraryTest {
         assertEquals(fourfive, lib.playtime("Celeste"));
     }
 
+
+
     /*
     * contains
     */
 
+    /**
+     * Tests contains is false on an empty library.
+     */
+    @Test
+    public final void testContainsEmpty() {
+        /*
+        *  set up variables
+        */
+        SteamLibrary lib = this.constructorTest();
+        assertEquals(false, lib.contains("Pragmata"));
+    }
+
+    /**
+     * Tests contains is true for a present game and false for an absent one.
+     */
+    @Test
+    public final void testContainsPresentAndAbsent() {
+        /*
+        *  set up variables
+        */
+        final int tenthou = 10000;
+        SteamLibrary lib = this.createFromArgs(new String[] { "Pragmata" },
+                new int[] { tenthou });
+        /*
+        *  call method under test
+        */
+        assertTrue(lib.contains("Pragmata"));
+        assertFalse(lib.contains("Mario"));
+    }
+
+
+
     /*
     * size
     */
+
+    /**
+     * Tests size is zero on an empty library.
+     */
+    @Test
+    public final void testSizeEmpty() {
+        /*
+        *  set up variables
+        */
+        SteamLibrary lib = this.constructorTest();
+        /*
+        *  call method under test
+        */
+        assertEquals(0, lib.size());
+    }
+
+    /**
+     * Tests size reports the number of games.
+     */
+    @Test
+    public final void testSizeNonempty() {
+        /*
+        *  set up variables
+        */
+        final int twohun = 200;
+        final int size = 3;
+        final int ninthou = 9000;
+        final int thirtyy = 300;
+        SteamLibrary lib = this.createFromArgs(
+                new String[] { "RD2", "MousePI", "Hades" },
+                new int[] { ninthou, twohun, thirtyy });
+        /*
+        *  call method under test
+        */
+        assertEquals(size, lib.size());
+    }
+
 
     /*
     * removeAny
