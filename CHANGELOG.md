@@ -58,5 +58,6 @@ the following form: YYYY.0M.0D.
 - newInstance at bottom and but at top of file
 
 ### jsut a reminder
-- stil have to finish steamLibrary1L, and make a file to showcase
-bc i skipped that step in 02 proof of concept
+- need to do reflection
+- finish test files
+- submit
