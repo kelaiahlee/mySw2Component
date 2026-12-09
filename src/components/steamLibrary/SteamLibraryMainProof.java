@@ -68,6 +68,29 @@ public final class SteamLibraryMainProof {
         out.println("After removing Resident Evil 2, games owned: "
                 + myLibrary.size());
         out.println();
+        out.println();
+        out.println();
+
+        /*
+         * USE CASE TWO, summer Sale hits and the player buys three new games
+            they have not been played yet, so each one starts at zero
+        */
+        String[] saleHaul = { "Elden Ring", "Baldur's Gate 3", "nightOftheConsumers" };
+        for (String game : saleHaul) {
+            if (!myLibrary.contains(game)) {
+                myLibrary.addGame(game);
+            }
+        }
+        out.println("Bought " + saleHaul.length + " games on sale. Library now "
+                + "has " + myLibrary.size() + " games.");
+
+        //gaining time
+        final int eldentime = 4200;
+        final int baltime = 8900;
+        final int nightOftheConsumersTime = 400;
+        myLibrary.addPlaytime("Elden Ring", eldentime);
+        myLibrary.addPlaytime("Baldur's Gate 3", baltime);
+        myLibrary.addPlaytime("Night Of the Consumers", nightOftheConsumersTime);
 
 
         out.close();
