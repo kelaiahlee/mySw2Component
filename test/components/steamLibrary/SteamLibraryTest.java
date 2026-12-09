@@ -43,6 +43,7 @@ public abstract class SteamLibraryTest {
     private SteamLibrary createFromArgs(String[] titles, int[] minutes) {
         assert titles.length == minutes.length : ""
                 + "Violation of: |titles| = |minutes|";
+
         SteamLibrary lib = this.constructorTest();
         for (int i = 0; i < titles.length; i++) {
             lib.addGame(titles[i]);
@@ -75,17 +76,101 @@ public abstract class SteamLibraryTest {
     * addGame
     */
 
+    /**
+    * Tests addGame on an empty library.
+    */
+    @Test
+    public final void testAddGameToEmpty() {
+        /*
+        *  set up variables
+        */
+        SteamLibrary lib = this.constructorTest();
+        /*
+        *  call method under test
+        */
+        lib.addGame("Portal");
+
+        assertEquals(1, lib.size());
+        assertTrue(lib.contains("Portal"));
+        assertEquals(0, lib.playtime("Portal"));
+    }
+
+    /**
+     * Tests addGame adding several games.
+    */
+    @Test
+    public final void testAddGameMultiple() {
+        /*
+        *  set up variables
+        */
+        SteamLibrary lib = this.constructorTest();
+        final int three = 3;
+        /*
+        *  call method under test
+        */
+        lib.addGame("Celeste");
+        lib.addGame("Hades");
+        lib.addGame("Stardew");
+
+        assertEquals(three, lib.size());
+        assertTrue(lib.contains("Stardew"));
+        assertTrue(lib.contains("Celeste"));
+        assertTrue(lib.contains("Hades"));
+    }
+
+
 
     /*
     * removeGame
     */
 
-    /*
-    * addPlaytime
+    /**
+     * Tests removeGame leaving the library empty.
+     */
+    @Test
+    public final void testRemoveGameToEmpty() {
+        /*
+        *  set up variables
+        */
+        final int onehun = 100;
+        SteamLibrary lib = this.createFromArgs(new String[] { "Portal" },
+                new int[] { onehun });
+        /*
+        *  call method under test
+        */
+        lib.removeGame("Portal");
+        assertEquals(0, lib.size());
+        assertFalse(lib.contains("Portal"));
+    }
+
+    /**
+    * Tests removeGame when other games remain.
     */
+    @Test
+    public final void testRemoveGameLeavingOthers() {
+        /*
+        *  set up variables
+        */
+        final int onehun = 100;
+        final int twohun = 200;
+        final int threehun = 300;
+
+        SteamLibrary lib = this.createFromArgs(
+                new String[] { "Portal", "Celeste", "Hades" },
+                new int[] { onehun, twohun, threehun });
+        /*
+        *  call method under test
+        */
+        lib.removeGame("Celeste");
+
+        assertEquals(2, lib.size());
+        assertFalse(lib.contains("Celeste"));
+        assertTrue(lib.contains("Portal"));
+        assertTrue(lib.contains("Hades"));
+    }
 
     /*
-    * playTime
+    * addPlayTime
     */
 
     /*
