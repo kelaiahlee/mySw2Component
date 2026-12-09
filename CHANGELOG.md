@@ -68,3 +68,7 @@ the following form: YYYY.0M.0D.
 ## Added
 - reflection summary in 06 doc
 - put code in steamLibraryTest file
+
+## fixed
+
+- fixed where i wrote SteamLibraryTest code, it was the other file
