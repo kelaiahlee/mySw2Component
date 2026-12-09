@@ -86,23 +86,41 @@ public class SteamLibrary1L extends SteamLibrarySecondary{
         assert this.conventionHolds();
     }
 
+    @Override
+
+    public void transferFrom(SteamLibrary source) {
+        assert source != null : "Violation of: source is not null";
+        assert source != this : "Violation of: source is not this";
+        assert source instanceof SteamLibrary1L : "";
+        /*
+         * This cast cannot fail since the assert above would have stopped
+         * execution in that case.
+         */
+        SteamLibrary1L localSource = (SteamLibrary1L) source;
+        this.rep = localSource.rep;
+        localSource.createNewRep();
+    }
+
     /*
      * Kernal methods
      */
     @Override
     public Pair<String, Integer> removeAny() {
-
+        assert this.rep.size() > 0 : "Violation of: this is not empty";
+        return this.rep.removeAny();
     }
 
     @Override
     public void addGame(String title) {
-    assert title != null : "Violation of: title is not null";
-    assert !this.rep.hasKey(title) : "Violation of: title is not in this";
-         this.rep.add(title, 0);
+        assert title != null : "Violation of: title is not null";
+        assert !this.rep.hasKey(title) : "Violation of: title is not in this";
+        this.rep.add(title, 0);
     }
 
     @Override
     public void removeGame(String title) {
+        assert title != null : "Violation of: title is not null";
+        assert this.rep.hasKey(title) : "Violation of: title is in this";
         this.rep.remove(title);
     }
 
@@ -118,22 +136,22 @@ public class SteamLibrary1L extends SteamLibrarySecondary{
 
     @Override
     public int playtime(String title) {
-
+        assert title != null : "Violation of: title is not null";
+        assert this.rep.hasKey(title) : "Violation of: title is in this";
+        return this.rep.value(title);
     }
 
     @Override
     public boolean contains(String title) {
-
+        assert title != null : "Violation of: title is not null";
+        return this.rep.hasKey(title);
     }
 
     @Override
     public int size() {
-
+         return this.rep.size();
     }
 
-   // @Override
-   // do i need this??
-    //public void transferFrom(SteamLibrary arg0) {
-    //}
+
 }
 

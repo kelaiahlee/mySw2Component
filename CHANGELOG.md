@@ -36,6 +36,7 @@ the following form: YYYY.0M.0D.
 ### Fixed
 - checkstyle spacing
 - adjusted method order
+- red errors from transferFrom method
 
 ## Added
 -removeAny in the kernal to look at game,time pairs
