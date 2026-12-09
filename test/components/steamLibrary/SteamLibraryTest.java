@@ -737,6 +737,48 @@ public abstract class SteamLibraryTest {
     * toString
     */
 
+
+    /**
+    * Tests toString on an empty library and that it leaves the library
+    * unchanged.
+    */
+    @Test
+    public final void testToStringEmpty() {
+        /*
+        * Set up variables
+        */
+        SteamLibrary lib = this.constructorTest();
+
+        /*
+        * Call method under test
+        */
+        String result = lib.toString();
+
+
+        assertEquals("{}", result);
+        assertEquals(0, lib.size());
+    }
+
+    /**
+     * Tests toString on a single-game library.
+     */
+    @Test
+    public final void testToStringSingle() {
+        /* Set up variables */
+        final int time = 5430;
+        SteamLibrary lib = this.createFromArgs(
+                new String[] { "Hollow Knight" },
+                new int[] { time});
+
+        /* Call method under test */
+        String result = lib.toString();
+
+        /* Check results */
+        assertEquals("{(Hollow Knight, 5430)}", result);
+        assertEquals(1, lib.size());
+        assertEquals(time, lib.playtime("Hollow Knight"));
+    }
+
     /*
     * equals
     */

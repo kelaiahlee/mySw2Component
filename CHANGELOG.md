@@ -58,7 +58,7 @@ the following form: YYYY.0M.0D.
 - newInstance at bottom and but at top of file
 
 ### jsut a reminder
-- need to do reflection
+
 - finish test files
 - submit
 
@@ -70,7 +70,7 @@ the following form: YYYY.0M.0D.
 - put code in steamLibraryTest file
 - test file comments
 - finished crearefromargs method
-- developed testing methods 
+- developed testing methods
 ## fixed
 - fixed red erros
 - fixed where i wrote SteamLibraryTest code, it was the other file
