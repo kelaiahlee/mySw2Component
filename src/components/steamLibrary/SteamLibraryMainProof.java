@@ -25,7 +25,8 @@ public final class SteamLibraryMainProof {
     public static void main(String[] args) {
         SimpleWriter out = new SimpleWriter1L();
         SteamLibrary myLibrary = new SteamLibrary1L();
-
+        final int percent = 100;
+        final int min = 60;
 
         /*USE CASE ONE, a single player's game library and a play report*/
 
@@ -91,6 +92,27 @@ public final class SteamLibraryMainProof {
         myLibrary.addPlaytime("Elden Ring", eldentime);
         myLibrary.addPlaytime("Baldur's Gate 3", baltime);
         myLibrary.addPlaytime("Night Of the Consumers", nightOftheConsumersTime);
+
+        out.println("------ Your Year of games Review ------ :)");
+
+        int totalMinutes = myLibrary.totalPlaytime();
+        int totalHours = totalMinutes / 60;
+
+        out.println("Games in library: " + myLibrary.size());
+        out.println("Total time played: " + totalHours + " hours ("
+                + totalMinutes + " minutes)");
+
+        String topGame = myLibrary.mostPlayed();
+        int topMinutes = myLibrary.playtime(topGame);
+
+        //Percent of the year's playtime spent on the single top game.
+        int topPercent = 0;
+        if (totalMinutes > 0) {
+            topPercent = (topMinutes * percent) / totalMinutes;
+        }
+        out.println("Your #1 game: " + topGame + " (" + (topMinutes / min)
+                + " hours, " + topPercent + "% of your playtime)");
+
 
 
         out.close();
