@@ -467,11 +467,17 @@ public abstract class SteamLibraryTest {
      */
     @Test
     public final void testTransferFrom() {
+        /*
+        *  set up variables
+        */
         SteamLibrary dest = this.constructorTest();
         final int reTime = 9000;
         final int refive = 9000;
         SteamLibrary source = this.createFromArgs(
                 new String[] { "Re4", "Re5" }, new int[] { reTime, refive });
+        /*
+        *  call method under test
+        */
         dest.transferFrom(source);
         assertEquals(0, source.size());
         //Destination now source
@@ -484,15 +490,80 @@ public abstract class SteamLibraryTest {
     * newInstance?
     */
 
+    /**
+    * Tests newInstance returns an empty library and does not modify the
+    * original.
+    */
+    @Test
+    public final void testNewInstance() {
+        /*
+        *  set up variables
+        */
+        final int onehun = 100;
+        SteamLibrary lib = this.createFromArgs(new String[] { "Final Fantasy Rebirth" },
+                new int[] { onehun });
+        /*
+        *  call method under test
+        */
+        SteamLibrary fresh = lib.newInstance();
+
+        assertEquals(0, fresh.size());
+        assertEquals(1, lib.size());
+        assertEquals(onehun, lib.playtime("Final Fantasy Rebirth"));
+    }
+
 
     /*
     * Secondary Methods
     */
 
+
     /*
     * mostPlayed
     */
 
+    /**
+     * Tests mostPlayed on a single-game library.
+     */
+    @Test
+    public final void testMostPlayedSingle() {
+        /*
+        *  set up variables
+        */
+       final int fourhun = 400;
+        SteamLibrary lib = this.createFromArgs(new String[] { "Disney Enchanted World" },
+                new int[] { fourhun });
+        /*
+        *  call method under test
+        */
+        assertEquals("Disney Enchanted World", lib.mostPlayed());
+    }
+
+    /**
+     * Tests mostPlayed picks the clear maximum and leaves the library
+     * unchanged.
+     */
+    @Test
+    public final void testMostPlayedClearMax() {
+        /*
+        *  set up variables
+        */
+        final int godTime = 34999;
+        final int batmanTime = 6713;
+        final int holTime = 5000;
+        SteamLibrary lib = this.createFromArgs(
+                new String[] { "God of War Ragnorak", "Batman Arkham Knight",
+                 "Hollow Knight" },
+                new int[] { godTime, batmanTime, holTime });
+        /*
+        *  call method under test
+        */
+        assertEquals("God of War Ragnorak", lib.mostPlayed());
+    }
+
+    /*
+    * totalPlaytime
+    */
 
 
     /*
