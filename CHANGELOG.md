@@ -50,6 +50,7 @@ the following form: YYYY.0M.0D.
 - began steamLibrary1L method code
 - created convention and correspondence clause
 - finished proof of cases file
+- added use case 1 and two files for step 06
 ## Removed
 
 - referenced {@code naturalnumber} and replaced it with my component
