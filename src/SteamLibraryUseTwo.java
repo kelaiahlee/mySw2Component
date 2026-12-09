@@ -1,13 +1,16 @@
-package components.steamLibrary;
+
 
 import components.simplewriter.SimpleWriter;
 import components.simplewriter.SimpleWriter1L;
+import components.steamLibrary.SteamLibrary;
+import components.steamLibrary.SteamLibrary1L;
 
 
 /**
  * Proof-of-concept for {@code SteamLibrary}. It demonstrates the client
  * view by building libraries and exercising a range of kernel, secondary, and
- * {@code Object} methods across two different use cases.
+ * {@code Object} methods across two different use cases. it is for the steam summer
+ * sale, when the player buys three new games
  */
 public final class SteamLibraryUseTwo {
 /**
@@ -52,7 +55,7 @@ public final class SteamLibraryUseTwo {
         out.println("------ Your Year of games Review ------ :)");
 
         int totalMinutes = myLibrary.totalPlaytime();
-        int totalHours = totalMinutes / 60;
+        int totalHours = totalMinutes / min;
 
         out.println("Games in library: " + myLibrary.size());
         out.println("Total time played: " + totalHours + " hours ("

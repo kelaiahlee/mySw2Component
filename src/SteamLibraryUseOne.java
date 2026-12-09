@@ -1,15 +1,19 @@
 
-package components.steamLibrary;
+
 
 import components.simplewriter.SimpleWriter;
 import components.simplewriter.SimpleWriter1L;
+import components.steamLibrary.SteamLibrary;
+import components.steamLibrary.SteamLibrary1L;
 
 
 /**
  * Proof-of-concept for {@code SteamLibrary}. It demonstrates the client
  * view by building libraries and exercising a range of kernel, secondary, and
- * {@code Object} methods across two different use cases.
- */
+ * {@code Object} methods across two different use cases. This is for a single player's
+ *  game library and a play report
+ **/
+
 public final class SteamLibraryUseOne {
 /**
      * Private constructor so this utility class cannot be instantiated.

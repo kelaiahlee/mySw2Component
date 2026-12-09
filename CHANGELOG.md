@@ -51,8 +51,9 @@ the following form: YYYY.0M.0D.
 - created convention and correspondence clause
 - finished proof of cases file
 - added use case 1 and two files for step 06
-## Removed
 
+## Removed
+- steamLibraryMain proof was removed
 - referenced {@code naturalnumber} and replaced it with my component
 - newInstance at bottom and but at top of file
 
