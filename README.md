@@ -80,3 +80,5 @@ comparing to an oracle object.
 ---
 
 *A portfolio project for OSU's Software Components course.* (ノ◕ヮ◕)ノ*:･ﾟ✧
+
+*reflection found in 06 doc file*
