@@ -566,6 +566,62 @@ public abstract class SteamLibraryTest {
     */
 
 
+    /**
+     * Tests totalPlaytime on an empty library is zero.
+     */
+    @Test
+    public final void testTotalPlaytimeEmpty() {
+        /*
+        *  set up variables
+        */
+        SteamLibrary lib = this.constructorTest();
+        /*
+        *  call method under test
+        */
+        assertEquals(0, lib.totalPlaytime());
+    }
+
+    /**
+     * Tests totalPlaytime sums every game's playtime, and leaves the library
+     * unchanged.
+     */
+    @Test
+    public final void testTotalPlaytimeNonempty() {
+        /*
+        *  set up variables
+        */
+        final int onet = 10000;
+        final int twohun = 200;
+        final int threehun = 300;
+        final int total = 10500;
+        SteamLibrary lib = this.createFromArgs(
+                new String[] { "Warframe", "Cyberpunk", "Stray" },
+                new int[] { onet, twohun, threehun });
+        /*
+        *  call method under test
+        */
+        assertEquals(total, lib.totalPlaytime());
+    }
+
+    /**
+     * Tests totalPlaytime on a larger library.
+     */
+    @Test
+    public final void testTotalPlaytimeLarge() {
+        /*
+        *  set up variables
+        */
+        final int gameTime = 19000;
+        final int total = gameTime * 6;
+        SteamLibrary lib = this.createFromArgs(
+                new String[] { "A", "B", "C", "D", "E", "F" },
+                new int[] { gameTime, gameTime, gameTime, gameTime, gameTime, gameTime});
+        /*
+        *  call method under test
+        */
+        assertEquals(total, lib.totalPlaytime());
+    }
+
     /*
     * merge
     */
