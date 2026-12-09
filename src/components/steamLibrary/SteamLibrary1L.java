@@ -18,7 +18,7 @@ import components.map.Map1L;
  * </pre>
  * @author Kelaiah Evans
  */
-public class SteamLibrary1L extends SteamLibrarySecondary{
+public class SteamLibrary1L extends SteamLibrarySecondary {
     /*
      * Private members ---------------------------------------------------
      */
@@ -87,7 +87,6 @@ public class SteamLibrary1L extends SteamLibrarySecondary{
     }
 
     @Override
-
     public void transferFrom(SteamLibrary source) {
         assert source != null : "Violation of: source is not null";
         assert source != this : "Violation of: source is not this";
