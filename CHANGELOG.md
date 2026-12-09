@@ -57,10 +57,6 @@ the following form: YYYY.0M.0D.
 - referenced {@code naturalnumber} and replaced it with my component
 - newInstance at bottom and but at top of file
 
-### jsut a reminder
-
-- finish test files
-- submit
 
 
 ## [2026.09.12]
