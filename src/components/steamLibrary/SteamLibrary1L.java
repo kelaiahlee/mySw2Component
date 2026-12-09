@@ -18,7 +18,7 @@ import components.map.Map1L;
  * </pre>
  * @author Kelaiah Evans
  */
-public class SteamLibrary1L extends SteamLibrarySecondary {
+public final class SteamLibrary1L extends SteamLibrarySecondary {
     /*
      * Private members ---------------------------------------------------
      */
@@ -71,7 +71,7 @@ public class SteamLibrary1L extends SteamLibrarySecondary {
     }
 
     @Override
-    public final SteamLibrary newInstance() {
+    public SteamLibrary newInstance() {
         try {
             return this.getClass().getConstructor().newInstance();
         } catch (ReflectiveOperationException e) {
@@ -81,7 +81,7 @@ public class SteamLibrary1L extends SteamLibrarySecondary {
     }
 
     @Override
-    public final void clear() {
+    public void clear() {
         this.createNewRep();
         assert this.conventionHolds();
     }

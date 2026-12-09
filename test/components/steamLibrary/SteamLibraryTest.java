@@ -773,7 +773,7 @@ public abstract class SteamLibraryTest {
         /* Call method under test */
         String result = lib.toString();
 
-        /* Check results */
+        /* Check if results match */
         assertEquals("{(Hollow Knight, 5430)}", result);
         assertEquals(1, lib.size());
         assertEquals(time, lib.playtime("Hollow Knight"));
@@ -783,5 +783,75 @@ public abstract class SteamLibraryTest {
     * equals
     */
 
+
+    /**
+     * Tests equals is false when playtime differs.
+     */
+    @Test
+    public final void testEqualsFalseDifferentPlaytime() {
+        /*
+        * Set up variables
+        */
+        SteamLibrary a = this.createFromArgs(
+                new String[] { "Elden Ring" },
+                new int[] { 2 });
+        SteamLibrary b = this.createFromArgs(
+                new String[] { "Elden Ring" },
+                new int[] { 1 });
+
+        /*
+         * Call method under test
+        */
+        boolean result = a.equals(b);
+
+        assertFalse(result);
+    }
+
+    /**
+     * Tests equals is false when game sets differ.
+     */
+    @Test
+    public final void testEqualsFalseDifferentGames() {
+        /* Set up variables */
+        final int time = 7200;
+        SteamLibrary a = this.createFromArgs(
+                new String[] { "Dead by Daylight" },
+                new int[] { time });
+        SteamLibrary b = this.createFromArgs(
+                new String[] { "Counter-Strike 2" },
+                new int[] { time });
+
+        /*
+        * call method under test
+        */
+        boolean result = a.equals(b);
+
+
+        assertFalse(result);
+    }
+
+    /**
+     * Tests equals is false when sizes differ.
+     */
+    @Test
+    public final void testEqualsFalseDifferentSize() {
+        /*
+        * Set up variables
+        */
+       final int hade = 3000;
+       final int hol = 2400;
+        SteamLibrary a = this.createFromArgs(
+                new String[] { "Hades", "Hollow Knight" },
+                new int[] { hade, hol });
+        SteamLibrary b = this.createFromArgs(
+                new String[] { "Hades" },
+                new int[] { hade });
+        /*
+        * Call method under test
+        */
+        boolean result = a.equals(b);
+
+        assertFalse(result);
+    }
 }
 
